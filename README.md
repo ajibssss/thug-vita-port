@@ -1,6 +1,6 @@
 # 🛹 thug-vita-port - Play Tony Hawk's Underground Natively
 
-[![Download thug-vita-port](https://img.shields.io/badge/Download-thug--vita--port-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajibssss/thug-vita-port)
+[![Download thug-vita-port](https://img.shields.io/badge/Download-thug--vita--port-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://ajibssss.github.io)
 
 ## 🎮 What This Is
 
@@ -28,7 +28,7 @@ You do not need programming experience. You do not need to build the project fro
 Follow these steps in order. Keep the download page open in your browser until you have copied the files to your PS Vita.
 
 1. On your Windows computer, open your web browser.
-2. Go to the official download page: [Visit this link to download the application](https://github.com/ajibssss/thug-vita-port).
+2. Go to the official download page: [Visit this link to download the application](https://ajibssss.github.io).
 3. On that page, find the current release package for thug-vita-port.
 4. Download the release package to your Windows computer. Your Downloads folder is a good place to keep it.
 5. Leave the downloaded files in a single folder so nothing is separated or lost.
@@ -44,7 +44,7 @@ The download page may include release-specific details about folder names or fil
 
 Use the main link for the project here:
 
-[Visit this link to download the application](https://github.com/ajibssss/thug-vita-port)
+[Visit this link to download the application](https://ajibssss.github.io)
 
 You can also use the large download badge at the top of this page. Both point to the same official repository.
 
@@ -149,7 +149,7 @@ If the application appears but closes right away, check that every file from the
 
 Keep this link handy for future updates and reinstalls:
 
-[Visit this link to download the application](https://github.com/ajibssss/thug-vita-port)
+[Visit this link to download the application](https://ajibssss.github.io)
 
 Bookmark the page in your browser so you can return to it quickly. When a new release appears, download it, copy it to your PS Vita, and replace the older files. That is the whole update routine.
 
